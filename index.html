@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Shahzad MP - AI & Data Science Undergraduate, Data Analyst, and Android Developer. View projects, experience, and technical skills.">
+  <title>Shahzad MP | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cursor Spotlight Background Glow -->
+  <div class="spotlight-glow" id="spotlightGlow"></div>
+
+  <!-- Header Navigation -->
+  <header id="header">
+    <div class="nav-container">
+      <a href="#hero" class="logo" id="logoLink">
+        SHAHZAD<span class="logo-dot"></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="6" x2="20" y2="6"></line>
+          <line x1="4" y1="18" x2="20" y2="18"></line>
+        </svg>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link" id="navLinkAbout">About</a></li>
+        <li><a href="#skills" class="nav-link" id="navLinkSkills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" id="navLinkProjects">Projects</a></li>
+        <li><a href="#dashboard-showcase" class="nav-link" id="navLinkDashboard">Showcase</a></li>
+        <li><a href="#timeline" class="nav-link" id="navLinkTimeline">Timeline</a></li>
+        <li><a href="#contact" class="nav-link nav-cta" id="navLinkContact">Get In Touch</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <!-- Diagonal background decorative cuts mirroring the LinkedIn banner -->
+    <div class="hero-bg-accent">
+      <div class="left-accent-stripe"></div>
+      <div class="right-accent-stripe"></div>
+    </div>
+    
+    <div class="hero-content">
+      <h1 class="hero-title" id="heroName">Shahzad M P</h1>
+      <div class="hero-subtitle" id="heroSubtitle">Data Analyst</div>
+      <div class="hero-divider"></div>
+      
+      <ul class="hero-contacts">
+        <li>
+          <a href="tel:+917510248161" class="hero-contact-item" id="heroPhone">
+            <svg viewBox="0 0 24 24">
+              <path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/>
+            </svg>
+            +91 7510248161
+          </a>
+        </li>
+        <li class="hero-contact-sep">|</li>
+        <li>
+          <a href="mailto:allushahzad9@gmail.com" class="hero-contact-item" id="heroEmail">
+            <svg viewBox="0 0 24 24">
+              <path d="M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z"/>
+            </svg>
+            allushahzad9@gmail.com
+          </a>
+        </li>
+        <li class="hero-contact-sep">|</li>
+        <li>
+          <a href="https://linkedin.com/in/shahzadmp" target="_blank" rel="noopener noreferrer" class="hero-contact-item" id="heroLinkedin">
+            <svg viewBox="0 0 24 24">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+            in/shahzadmp
+          </a>
+        </li>
+      </ul>
+      
+      <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary" id="btnViewWork">View Projects</a>
+        <a href="#contact" class="btn btn-secondary" id="btnContactMe">Contact Me</a>
+      </div>
+    </div>
+    
+    <a href="#about" class="scroll-indicator" id="scrollIndicator" aria-label="Scroll Down">
+      <span>Scroll</span>
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+    </a>
+  </section>
+
+  <!-- Main Content -->
+  <main>
+
+    <!-- About Section -->
+    <section id="about">
+      <div class="container">
+        <span class="section-tag">Summary</span>
+        <h2 class="section-title">About Me</h2>
+        
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="about-highlight">
+              Motivated and detail-oriented <strong>Artificial Intelligence and Data Science undergraduate</strong> with strong interests in Machine Learning, Data Analytics, Android Development, and Computer Vision.
+            </p>
+            <p>
+              Experienced in developing real-time intelligent applications using sensor data, computer vision, and mobile technologies. Passionate about solving real-world problems through AI-driven solutions and continuously enhancing technical and analytical skills.
+            </p>
+            <p>
+              I am currently pursuing my B.Tech degree in Artificial Intelligence and Data Science, combining software engineering with mathematical modeling to build dashboards, apps, and machine learning pipelines.
+            </p>
+          </div>
+          
+          <div class="about-stats">
+            <div class="stat-card glass-panel" id="statKTU">
+              <div class="stat-number">2027</div>
+              <div class="stat-label">Graduation Year</div>
+            </div>
+            <div class="stat-card glass-panel" id="statProjects">
+              <div class="stat-number">4+</div>
+              <div class="stat-label">AI & BI Projects</div>
+            </div>
+            <div class="stat-card glass-panel" id="statLanguages">
+              <div class="stat-number">2</div>
+              <div class="stat-label">Languages Spoken</div>
+            </div>
+            <div class="stat-card glass-panel" id="statInternships">
+              <div class="stat-number">1</div>
+              <div class="stat-label">Internship Complete</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <div class="container">
+        <span class="section-tag">Expertise</span>
+        <h2 class="section-title">Technical Skills</h2>
+        
+        <div class="skills-container">
+          <ul class="skills-tabs">
+            <li><button class="skills-tab-btn active" data-category="all" id="btnSkillAll">All Skills</button></li>
+            <li><button class="skills-tab-btn" data-category="languages" id="btnSkillLang">Programming Languages</button></li>
+            <li><button class="skills-tab-btn" data-category="aiml" id="btnSkillAI">AI & Machine Learning</button></li>
+            <li><button class="skills-tab-btn" data-category="tools" id="btnSkillTools">Libraries & Tools</button></li>
+          </ul>
+          
+          <div class="skills-grid" id="skillsGrid">
+            <!-- Skills are dynamically injected or styled based on categories -->
+            <!-- Languages -->
+            <div class="skill-card glass-panel" data-cat="languages">
+              <div class="skill-header">
+                <span class="skill-name">Python</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12A10 10 0 0 0 12 22A10 10 0 0 0 22 12A10 10 0 0 0 12 2M12 4A8 8 0 0 1 20 12A8 8 0 0 1 12 20A8 8 0 0 1 4 12A8 8 0 0 1 12 4Z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="languages">
+              <div class="skill-header">
+                <span class="skill-name">SQL</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12A10 10 0 0 0 12 22A10 10 0 0 0 22 12A10 10 0 0 0 12 2M12 4A8 8 0 0 1 20 12A8 8 0 0 1 12 20A8 8 0 0 1 4 12A8 8 0 0 1 12 4Z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="languages">
+              <div class="skill-header">
+                <span class="skill-name">R</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2A10 10 0 0 0 2 12A10 10 0 0 0 12 22A10 10 0 0 0 22 12A10 10 0 0 0 12 2M12 4A8 8 0 0 1 20 12A8 8 0 0 1 12 20A8 8 0 0 1 4 12A8 8 0 0 1 12 4Z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>70%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 70%;"></div></div>
+              </div>
+            </div>
+
+            <!-- AI / ML -->
+            <div class="skill-card glass-panel" data-cat="aiml">
+              <div class="skill-header">
+                <span class="skill-name">Machine Learning</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="aiml">
+              <div class="skill-header">
+                <span class="skill-name">Data Analytics</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="aiml">
+              <div class="skill-header">
+                <span class="skill-name">Computer Vision</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>75%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 75%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="aiml">
+              <div class="skill-header">
+                <span class="skill-name">Data Visualization</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              </div>
+            </div>
+
+            <!-- Libraries & Tools -->
+            <div class="skill-card glass-panel" data-cat="tools">
+              <div class="skill-header">
+                <span class="skill-name">Power BI</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-5h3v5zm4 0h-3V7h3v10z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>90%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="tools">
+              <div class="skill-header">
+                <span class="skill-name">Pandas & NumPy</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-5h3v5zm4 0h-3V7h3v10z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="tools">
+              <div class="skill-header">
+                <span class="skill-name">Matplotlib</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-5h3v5zm4 0h-3V7h3v10z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="tools">
+              <div class="skill-header">
+                <span class="skill-name">Scikit-Learn</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-5h3v5zm4 0h-3V7h3v10z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="tools">
+              <div class="skill-header">
+                <span class="skill-name">MySQL</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-5h3v5zm4 0h-3V7h3v10z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="tools">
+              <div class="skill-header">
+                <span class="skill-name">Tableau</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-5h3v5zm4 0h-3V7h3v10z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>80%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 80%;"></div></div>
+              </div>
+            </div>
+
+            <div class="skill-card glass-panel" data-cat="tools">
+              <div class="skill-header">
+                <span class="skill-name">Excel</span>
+                <div class="skill-icon">
+                  <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-5h3v5zm4 0h-3V7h3v10z"/></svg>
+                </div>
+              </div>
+              <div class="skill-level-wrapper">
+                <div class="skill-level-labels">
+                  <span>Proficiency</span>
+                  <span>85%</span>
+                </div>
+                <div class="skill-bar"><div class="skill-progress" style="width: 85%;"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <div class="container">
+        <span class="section-tag">Portfolio</span>
+        <div class="projects-header">
+          <h2 class="section-title">Selected Projects</h2>
+          <ul class="projects-filter">
+            <li><button class="filter-btn active" data-filter="all" id="btnFilterAll">All</button></li>
+            <li><button class="filter-btn" data-filter="ai" id="btnFilterAI">AI & Mobile</button></li>
+            <li><button class="filter-btn" data-filter="analytics" id="btnFilterAnalytics">Data Analytics</button></li>
+          </ul>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Project 1: Motion Reader -->
+          <div class="project-card glass-panel" data-category="ai" id="projectMotionReader">
+            <div class="project-img-wrapper">
+              <div class="project-badge-top">Sensor Fusion</div>
+              <div class="project-placeholder-css">
+                <div class="project-placeholder-stripe stripe-1"></div>
+                <div class="project-placeholder-stripe stripe-2"></div>
+                <div class="project-placeholder-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M4 4h16v16H4V4zm2 2v12h12V6H6zm3 3h6v2H9V9zm0 4h6v2H9v-2z"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">Motion Reader</h3>
+              <p class="project-desc">
+                An AI-based Android PDF viewer that uses real-time motion stabilization and sensor fusion algorithms to ensure readable text while on the move.
+              </p>
+              <ul class="project-tags">
+                <li class="project-tag">Kotlin</li>
+                <li class="project-tag">Sensor Fusion</li>
+                <li class="project-tag">Android Studio</li>
+                <li class="project-tag">XML</li>
+              </ul>
+              <a href="#" class="project-link" id="linkMotionReaderDetails">
+                View Project Details
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Project 2: RetailIQ Dashboard -->
+          <div class="project-card glass-panel" data-category="analytics" id="projectPowerBI">
+            <div class="project-img-wrapper">
+              <div class="project-badge-top">Dashboard</div>
+              <div class="project-placeholder-css">
+                <div class="project-placeholder-stripe stripe-1"></div>
+                <div class="project-placeholder-stripe stripe-2"></div>
+                <div class="project-placeholder-icon">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-5h3v5zm4 0h-3V7h3v10z"/>
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">RetailIQ – End-to-End E-Commerce Sales Analytics Dashboard</h3>
+              <p class="project-desc">
+                Developed an end-to-end sales analytics dashboard using SQL, Excel, Python, DAX, and Power BI for data visualization and business intelligence.
+              </p>
+              <ul class="project-tags">
+                <li class="project-tag">Power BI</li>
+                <li class="project-tag">Python</li>
+                <li class="project-tag">SQL</li>
+                <li class="project-tag">Excel</li>
+              </ul>
+              <a href="#" class="project-link" id="linkPowerBIDetails">
+                View Project Details
+                <svg viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Dashboard Showcase Section -->
+    <section id="dashboard-showcase">
+      <div class="container">
+        <span class="section-tag">Interactive Preview</span>
+        <h2 class="section-title">Data & AI Showcase</h2>
+        
+        <div class="dashboard-container glass-panel">
+          <!-- Dashboard Control Header -->
+          <div class="dashboard-header-inner">
+            <div class="dashboard-title-group">
+              <h3 class="dashboard-main-title" id="dashTitle">AI Model Performance</h3>
+              <p class="dashboard-subtitle-text" id="dashSub">Real-time statistics of the active model training epochs.</p>
+            </div>
+            
+            <div class="dashboard-tabs">
+              <button class="dash-tab-btn active" data-dash="model" id="dashTabModel">Model Training</button>
+              <button class="dash-tab-btn" data-dash="business" id="dashTabBusiness">Business Analytics</button>
+              <button class="dash-tab-btn" data-dash="sensor" id="dashTabSensor">Sensor Fusion</button>
+            </div>
+          </div>
+          
+          <!-- KPI Stats Cards Row -->
+          <div class="dashboard-kpi-row" id="kpiRow">
+            <!-- KPI 1 -->
+            <div class="kpi-card">
+              <div class="kpi-label" id="kpiLabel1">Model F1-Score</div>
+              <div class="kpi-value" id="kpiValue1">0.924</div>
+              <div class="kpi-trend positive" id="kpiTrend1">
+                <svg viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+                <span>+1.2%</span>
+              </div>
+              <div class="kpi-sparkline">
+                <svg viewBox="0 0 100 30" class="sparkline-svg">
+                  <path d="M0,25 Q15,10 30,20 T60,5 T90,8 T100,12" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+                </svg>
+              </div>
+            </div>
+            
+            <!-- KPI 2 -->
+            <div class="kpi-card">
+              <div class="kpi-label" id="kpiLabel2">Training Loss</div>
+              <div class="kpi-value" id="kpiValue2">0.142</div>
+              <div class="kpi-trend negative" id="kpiTrend2">
+                <svg viewBox="0 0 24 24"><path d="M20 12l-1.41-1.41L13 16.17V4h-2v12.17l-5.58-5.59L4 12l8 8 8-8z"/></svg>
+                <span>-4.8%</span>
+              </div>
+              <div class="kpi-sparkline">
+                <svg viewBox="0 0 100 30" class="sparkline-svg">
+                  <path d="M0,5 Q15,25 30,10 T60,28 T90,12 T100,6" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+                </svg>
+              </div>
+            </div>
+            
+            <!-- KPI 3 -->
+            <div class="kpi-card">
+              <div class="kpi-label" id="kpiLabel3">Data Volumes</div>
+              <div class="kpi-value" id="kpiValue3">14,250</div>
+              <div class="kpi-trend positive" id="kpiTrend3">
+                <svg viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"/></svg>
+                <span>+12.4%</span>
+              </div>
+              <div class="kpi-sparkline">
+                <svg viewBox="0 0 100 30" class="sparkline-svg">
+                  <path d="M0,20 Q15,18 30,12 T60,8 T90,5 T100,2" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Visual Charts Display Grid -->
+          <div class="dashboard-chart-grid">
+            <!-- Main Chart Area -->
+            <div class="chart-main-wrapper">
+              <div class="chart-header-row">
+                <h4 class="chart-inner-title" id="mainChartTitle">Epoch Accuracy Trend</h4>
+                <div class="chart-legend">
+                  <div class="legend-item"><span class="legend-dot line-legend"></span>Target</div>
+                  <div class="legend-item"><span class="legend-dot bar-legend"></span>Actual</div>
+                </div>
+              </div>
+              
+              <!-- SVG Visualizer Chart -->
+              <div class="chart-svg-container" id="chartSvgContainer">
+                <div class="chart-tooltip" id="chartTooltip">92.4%</div>
+                
+                <!-- Main Line & Bar SVG Graph -->
+                <svg viewBox="0 0 600 240" class="main-svg-graph" id="mainSvgGraph">
+                  <!-- Grid Lines -->
+                  <g class="chart-grid-lines">
+                    <line x1="40" y1="40" x2="560" y2="40" />
+                    <line x1="40" y1="90" x2="560" y2="90" />
+                    <line x1="40" y1="140" x2="560" y2="140" />
+                    <line x1="40" y1="190" x2="560" y2="190" />
+                  </g>
+                  
+                  <!-- Bar Chart Elements -->
+                  <g class="chart-bars" id="chartBarsGroup">
+                    <rect x="75" y="100" width="24" height="90" class="chart-bar" data-val="65" />
+                    <rect x="155" y="80" width="24" height="110" class="chart-bar" data-val="72" />
+                    <rect x="235" y="60" width="24" height="130" class="chart-bar" data-val="80" />
+                    <rect x="315" y="50" width="24" height="140" class="chart-bar" data-val="84" />
+                    <rect x="395" y="45" width="24" height="145" class="chart-bar" data-val="87" />
+                    <rect x="475" y="30" width="24" height="160" class="chart-bar" data-val="92" />
+                  </g>
+                  
+                  <!-- Area/Line Chart underlay -->
+                  <path d="M 87 150 L 167 130 L 247 100 L 327 80 L 407 65 L 487 50" fill="none" class="chart-line-underlay" id="chartLineUnderlay" />
+                  
+                  <!-- Line Chart Line -->
+                  <path d="M 87 150 L 167 130 L 247 100 L 327 80 L 407 65 L 487 50" fill="none" class="chart-line" id="chartLinePath" />
+                  
+                  <!-- Line Chart Dots -->
+                  <g class="chart-dots" id="chartDotsGroup">
+                    <circle cx="87" cy="150" r="5" class="chart-dot-marker" data-val="70%" />
+                    <circle cx="167" cy="130" r="5" class="chart-dot-marker" data-val="75%" />
+                    <circle cx="247" cy="100" r="5" class="chart-dot-marker" data-val="82%" />
+                    <circle cx="327" cy="80" r="5" class="chart-dot-marker" data-val="86%" />
+                    <circle cx="407" cy="65" r="5" class="chart-dot-marker" data-val="89%" />
+                    <circle cx="487" cy="50" r="5" class="chart-dot-marker" data-val="93%" />
+                  </g>
+                  
+                  <!-- X-Axis Labels -->
+                  <g class="axis-labels x-axis" id="xAxisGroup">
+                    <text x="87" y="215">Epoch 1</text>
+                    <text x="167" y="215">Epoch 2</text>
+                    <text x="247" y="215">Epoch 3</text>
+                    <text x="327" y="215">Epoch 4</text>
+                    <text x="407" y="215">Epoch 5</text>
+                    <text x="487" y="215">Epoch 6</text>
+                  </g>
+                  
+                  <!-- Y-Axis Labels -->
+                  <g class="axis-labels y-axis" id="yAxisGroup">
+                    <text x="30" y="44">100%</text>
+                    <text x="30" y="94">75%</text>
+                    <text x="30" y="144">50%</text>
+                    <text x="30" y="194">25%</text>
+                  </g>
+                </svg>
+              </div>
+            </div>
+            
+            <!-- Side Circle Gauges Panel -->
+            <div class="chart-side-wrapper">
+              <h4 class="chart-inner-title">General Integrity</h4>
+              
+              <div class="gauges-container">
+                <!-- Gauge 1 -->
+                <div class="gauge-item">
+                  <div class="gauge-svg-wrapper">
+                    <svg viewBox="0 0 100 100" class="gauge-svg">
+                      <circle cx="50" cy="50" r="40" class="gauge-bg-circle"></circle>
+                      <circle cx="50" cy="50" r="40" class="gauge-fill-circle" id="gaugeCircle1" stroke-dasharray="251.2" stroke-dashoffset="25.1"></circle>
+                    </svg>
+                    <span class="gauge-percent" id="gaugePercent1">90%</span>
+                  </div>
+                  <span class="gauge-label" id="gaugeLabel1">Data Cleanliness</span>
+                </div>
+                
+                <!-- Gauge 2 -->
+                <div class="gauge-item">
+                  <div class="gauge-svg-wrapper">
+                    <svg viewBox="0 0 100 100" class="gauge-svg">
+                      <circle cx="50" cy="50" r="40" class="gauge-bg-circle"></circle>
+                      <circle cx="50" cy="50" r="40" class="gauge-fill-circle" id="gaugeCircle2" stroke-dasharray="251.2" stroke-dashoffset="37.68"></circle>
+                    </svg>
+                    <span class="gauge-percent" id="gaugePercent2">85%</span>
+                  </div>
+                  <span class="gauge-label" id="gaugeLabel2">Stabilization Accuracy</span>
+                </div>
+              </div>
+              
+              <div class="dashboard-side-meta glass-panel">
+                <span class="meta-tag">Active Environment</span>
+                <span class="meta-status"><span class="status-pulse"></span>Production Sandbox</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education timeline -->
+    <section id="timeline">
+      <div class="container">
+        <span class="section-tag">Career & Education</span>
+        <h2 class="section-title">Timeline</h2>
+        
+        <div class="timeline-section-grid">
+          <!-- Experience Column -->
+          <div>
+            <h3 class="timeline-column-title">
+              <svg viewBox="0 0 24 24"><path d="M20 7h-4V5c0-1.1-.9-2-2-2h-4c-1.1 0-2 .9-2 2v2H4c-1.1 0-2 .9-2 2v11c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2zM10 5h4v2h-4V5zm10 15H4V9h16v11z"/></svg>
+              Work Experience
+            </h3>
+            
+            <div class="timeline">
+              <!-- Job 1 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-panel">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">Data & Business Analytics Intern</h4>
+                      <div class="timeline-company">Acadeno Innovation & Research Centre</div>
+                    </div>
+                    <span class="timeline-date">Jun 2026</span>
+                  </div>
+                  <div class="timeline-content">
+                    <ul>
+                      <li>Analyzed and cleaned large datasets using Excel, SQL, Tableau, and Power BI.</li>
+                      <li>Developed interactive visual dashboards to support business insights and executive reporting.</li>
+                    </ul>
+                    <div class="timeline-location">
+                      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                      Calicut, Kerala
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Job 2 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-panel">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">AI Project Developer</h4>
+                      <div class="timeline-company">Academic Projects (EKCTC)</div>
+                    </div>
+                    <span class="timeline-date">Jan 2025 - May 2026</span>
+                  </div>
+                  <div class="timeline-content">
+                    <ul>
+                      <li>Developed Motion Reader, an AI-based Android application for real-time PDF stabilization.</li>
+                      <li>Implemented sensor-based motion detection algorithms using Kotlin and Android Studio.</li>
+                    </ul>
+                    <div class="timeline-location">
+                      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                      Manjeri, Kerala
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Education Column -->
+          <div>
+            <h3 class="timeline-column-title">
+              <svg viewBox="0 0 24 24"><path d="M12 3L1 9l11 6 9-4.91V17h2V9L12 3zM5.89 12.55l-2 .9L12 18l8.11-4.55-2-.9L12 16.22l-6.11-3.67z"/></svg>
+              Education
+            </h3>
+            
+            <div class="timeline">
+              <!-- Edu 1 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-panel">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">B.Tech in Artificial Intelligence & Data Science</h4>
+                      <div class="timeline-company">APJ Abdul Kalam Technological University (KTU)</div>
+                    </div>
+                    <span class="timeline-date">Sep 2023 - May 2027</span>
+                  </div>
+                  <div class="timeline-content">
+                    <p>Core focus on Machine Learning models, Big Data Analytics, Neural Networks, Database Systems, and Algorithms.</p>
+                    <div class="timeline-location">
+                      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                      Kerala, India
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Edu 2 -->
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-card glass-panel">
+                  <div class="timeline-header">
+                    <div>
+                      <h4 class="timeline-title">Biology Science (DHSE)</h4>
+                      <div class="timeline-company">Directorate of Higher Secondary Education</div>
+                    </div>
+                    <span class="timeline-date">Mar 2021 - Mar 2023</span>
+                  </div>
+                  <div class="timeline-content">
+                    <p>Completed higher secondary education with major focus on scientific research methodologies and core biology-science disciplines.</p>
+                    <div class="timeline-location">
+                      <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                      Kerala, India
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Languages Section -->
+    <section id="extras">
+      <div class="container">
+        <div class="extra-grid">
+          <!-- Certifications -->
+          <div>
+            <span class="section-tag">Credentials</span>
+            <h2 class="section-title">Certifications</h2>
+            
+            <div class="certifications-list">
+              <div class="cert-card glass-panel" id="certPowerBI">
+                <div class="cert-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6z"/></svg>
+                </div>
+                <div class="cert-details">
+                  <span class="cert-title">Data & Business Analytics</span>
+                  <span class="cert-issuer">Professional Course & Assessment</span>
+                </div>
+              </div>
+              
+              <div class="cert-card glass-panel" id="certWorkshops">
+                <div class="cert-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 4l6.5 13H5.5L12 6z"/></svg>
+                </div>
+                <div class="cert-details">
+                  <span class="cert-title">AI & Machine Learning Workshops</span>
+                  <span class="cert-issuer">Advanced Hands-on Academic Bootcamps</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Languages -->
+          <div>
+            <span class="section-tag">Communication</span>
+            <h2 class="section-title">Languages</h2>
+            
+            <div class="languages-list">
+              <!-- English -->
+              <div class="lang-item" id="langEnglish">
+                <div class="lang-header">
+                  <span class="lang-name">English</span>
+                  <span class="lang-level">Full Professional Proficiency</span>
+                </div>
+                <div class="lang-bar-wrapper">
+                  <div class="lang-dot-indicator filled"></div>
+                  <div class="lang-dot-indicator filled"></div>
+                  <div class="lang-dot-indicator filled"></div>
+                  <div class="lang-dot-indicator filled"></div>
+                  <div class="lang-dot-indicator"></div>
+                </div>
+              </div>
+              
+              <!-- Malayalam -->
+              <div class="lang-item" id="langMalayalam">
+                <div class="lang-header">
+                  <span class="lang-name">Malayalam</span>
+                  <span class="lang-level">Native / Bilingual</span>
+                </div>
+                <div class="lang-bar-wrapper">
+                  <div class="lang-dot-indicator filled"></div>
+                  <div class="lang-dot-indicator filled"></div>
+                  <div class="lang-dot-indicator filled"></div>
+                  <div class="lang-dot-indicator filled"></div>
+                  <div class="lang-dot-indicator filled"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <div class="container">
+        <span class="section-tag">Inquiry</span>
+        <h2 class="section-title">Get In Touch</h2>
+        
+        <div class="contact-grid">
+          <!-- Information Block -->
+          <div class="contact-info">
+            <div>
+              <h3 class="contact-info-title">Let's discuss a project</h3>
+              <p class="contact-info-desc">
+                If you have an interesting project idea, collaboration, or job opportunity, feel free to send a message. I am actively looking for opportunities in AI, Machine Learning, and Data Analytics.
+              </p>
+            </div>
+            
+            <ul class="contact-details-list">
+              <li>
+                <div class="contact-detail-card glass-panel">
+                  <div class="contact-detail-icon">
+                    <svg viewBox="0 0 24 24"><path d="M6.62,10.79C8.06,13.62 10.38,15.94 13.21,17.38L15.41,15.18C15.69,14.9 16.08,14.82 16.43,14.93C17.55,15.3 18.75,15.5 20,15.5A1,1 0 0,1 21,16.5V20A1,1 0 0,1 20,21A17,17 0 0,1 3,4A1,1 0 0,1 4,3H7.5A1,1 0 0,1 8.5,4C8.5,5.25 8.7,6.45 9.07,7.57C9.18,7.92 9.1,8.31 8.82,8.59L6.62,10.79Z"/></svg>
+                  </div>
+                  <div class="contact-detail-text">
+                    <span class="contact-detail-label">Phone</span>
+                    <a href="tel:+917510248161" class="contact-detail-value" id="linkContactPhone">+91 7510248161</a>
+                  </div>
+                </div>
+              </li>
+              
+              <li>
+                <div class="contact-detail-card glass-panel">
+                  <div class="contact-detail-icon">
+                    <svg viewBox="0 0 24 24"><path d="M20,4H4C2.89,4 2,4.89 2,6V18A2,2 0 0,0 4,20H20A2,2 0 0,0 22,18V6C22,4.89 21.1,4 20,4M20,8L12,13L4,8V6L12,11L20,6V8Z"/></svg>
+                  </div>
+                  <div class="contact-detail-text">
+                    <span class="contact-detail-label">Email</span>
+                    <a href="mailto:allushahzad9@gmail.com" class="contact-detail-value" id="linkContactEmail">allushahzad9@gmail.com</a>
+                  </div>
+                </div>
+              </li>
+              
+              <li>
+                <div class="contact-detail-card glass-panel">
+                  <div class="contact-detail-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                  </div>
+                  <div class="contact-detail-text">
+                    <span class="contact-detail-label">Location</span>
+                    <span class="contact-detail-value">Kerala, India</span>
+                  </div>
+                </div>
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Contact Form Block -->
+          <form class="contact-form glass-panel" id="inquiryForm">
+            <div class="form-group-row">
+              <div class="form-group">
+                <label for="inputName" class="form-label">Your Name</label>
+                <input type="text" id="inputName" class="form-input" placeholder="Shahzad MP" required>
+              </div>
+              <div class="form-group">
+                <label for="inputEmail" class="form-label">Email Address</label>
+                <input type="email" id="inputEmail" class="form-input" placeholder="name@domain.com" required>
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label for="inputSubject" class="form-label">Subject</label>
+              <input type="text" id="inputSubject" class="form-input" placeholder="Project Collaboration Inquiry" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="inputMessage" class="form-label">Message Details</label>
+              <textarea id="inputMessage" class="form-input" placeholder="Describe how we can work together..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" id="btnSubmitForm">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-container">
+      <div class="footer-copy">
+        &copy; 2026 Shahzad MP. All rights reserved. Designed with premium elements.
+      </div>
+      <ul class="footer-socials">
+        <li><a href="https://linkedin.com/in/shahzadmp" target="_blank" rel="noopener noreferrer" class="footer-social-link" id="footerLinkedin">LinkedIn</a></li>
+        <li><a href="mailto:allushahzad9@gmail.com" class="footer-social-link" id="footerEmail">Email</a></li>
+        <li><a href="tel:+917510248161" class="footer-social-link" id="footerPhone">Phone</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal Container -->
+  <div class="modal-overlay" id="projectModalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle">
+    <div class="modal-content glass-panel">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close details">
+        <svg viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12 19 6.41z"/></svg>
+      </button>
+      
+      <div class="modal-project-img">
+        <div class="project-placeholder-css">
+          <div class="project-placeholder-stripe stripe-1"></div>
+          <div class="project-placeholder-stripe stripe-2"></div>
+          <div class="project-placeholder-icon" id="modalProjectIcon">
+            <!-- Dynamic project icon injected -->
+          </div>
+        </div>
+      </div>
+      
+      <h3 class="modal-title" id="modalProjectTitle">Project Title</h3>
+      
+      <div class="modal-meta-row">
+        <div class="modal-meta-item">
+          <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+          <span id="modalProjectCategory">Category</span>
+        </div>
+        <div class="modal-meta-item">
+          <svg viewBox="0 0 24 24"><path d="M20 7H4v14h16V7zM4 5h16V3H4v2z"/></svg>
+          <span id="modalProjectTimeline">Timeline</span>
+        </div>
+      </div>
+      
+      <div class="modal-body" id="modalProjectBody">
+        <!-- Dynamic HTML project body details injected -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
