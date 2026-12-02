@@ -978,6 +978,55 @@
   <!-- Toast Container -->
   <div class="toast-container" id="toastContainer"></div>
 
+    <script>
+    // Contact form -> Web3Forms (messages arrive in allushahzad9@gmail.com)
+    (function () {
+      var form = document.getElementById('inquiryForm');
+      var btn = document.getElementById('btnSubmitForm');
+      if (!form) return;
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        e.stopImmediatePropagation(); // stops script.js from showing a fake success
+
+        var originalText = btn.textContent;
+        btn.disabled = true;
+        btn.textContent = 'Sending...';
+
+        var payload = {
+          access_key: '2af25124-2e1f-44c5-92ca-84c7adfeba80',
+          name: document.getElementById('inputName').value,
+          email: document.getElementById('inputEmail').value,
+          subject: document.getElementById('inputSubject').value,
+          message: document.getElementById('inputMessage').value,
+          from_name: 'Portfolio Website'
+        };
+
+        try {
+          var res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          var data = await res.json();
+
+          if (data.success) {
+            btn.textContent = 'Message Sent ✓';
+            form.reset();
+          } else {
+            btn.textContent = 'Failed, try again';
+          }
+        } catch (err) {
+          btn.textContent = 'Network error, try again';
+        }
+
+        setTimeout(function () {
+          btn.disabled = false;
+          btn.textContent = originalText;
+        }, 3000);
+      }, true);
+    })();
+  </script>
   <script src="script.js"></script>
 </body>
 </html>
